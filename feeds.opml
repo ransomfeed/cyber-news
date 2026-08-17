@@ -270,6 +270,7 @@
   <outline htmlUrl="https://blog.google/threat-analysis-group/" text="Threat Analysis Group (TAG)" title="Threat Analysis Group (TAG)" type="rss" xmlUrl="https://blog.google/threat-analysis-group/rss"/>
   <outline htmlUrl="https://cloud.google.com/blog/topics/threat-intelligence/" text="Threat Intelligence" title="Threat Intelligence" type="rss" xmlUrl="https://cloudblog.withgoogle.com/topics/threat-intelligence/rss"/>
   <outline htmlUrl="https://www.netskope.com/blog/category/netskope-threat-labs" text="Threat Labs - Netskope" title="Threat Labs - Netskope" type="rss" xmlUrl="https://www.netskope.com/blog/category/netskope-threat-labs/feed"/>
+  <outline htmlUrl="https://threatcluster.io" text="ThreatCluster" title="ThreatCluster" type="rss" xmlUrl="https://threatcluster.io/feed.xml"/>
   <outline htmlUrl="https://threatpost.com" text="Threatpost" title="Threatpost" type="rss" xmlUrl="https://threatpost.com/feed"/>
   <outline htmlUrl="https://tldrsec.com/" text="tl;dr sec" title="tl;dr sec" type="rss" xmlUrl="https://rss.beehiiv.com/feeds/xgTKUmMmUm.xml"/>
   <outline htmlUrl="https://blog.trailofbits.com" text="Trail of Bits Blog" title="Trail of Bits Blog" type="rss" xmlUrl="https://blog.trailofbits.com/feed/"/>
