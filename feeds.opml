@@ -154,6 +154,7 @@
   <outline htmlUrl="https://blog.malwarebytes.com" text="Malwarebytes Labs" title="Malwarebytes Labs" type="rss" xmlUrl="https://blog.malwarebytes.com/feed/"/>
   <outline htmlUrl="https://malwaresloth.com" text="Malware Sloth" title="Malware Sloth" type="rss" xmlUrl="https://malwaresloth.com/rss.xml"/>
   <outline htmlUrl="https://malwaretech.com/" text="MalwareTech" title="MalwareTech" type="rss" xmlUrl="https://malwaretech.com/feed.xml"/>
+  <outline htmlUrl="https://metasequence-research.pages.dev/" text="MetaSequence" title="MetaSequence" type="rss" xmlUrl="https://metasequence-research.pages.dev/feeds/all.xml"/>
   <outline htmlUrl="https://www.microsoft.com/security/blog/" text="Microsoft Security Blog" title="Microsoft Security Blog" type="rss" xmlUrl="https://www.microsoft.com/security/blog/feed"/>
   <outline htmlUrl="https://www.microsoft.com/security/blog" text="Microsoft Security Blog" title="Microsoft Security Blog" type="rss" xmlUrl="https://cloudblogs.microsoft.com/microsoftsecure/feed/"/>
   <outline htmlUrl="https://msrc-blog.microsoft.com" text="Microsoft Security Response Center" title="Microsoft Security Response Center" type="rss" xmlUrl="https://msrc-blog.microsoft.com/feed"/>
